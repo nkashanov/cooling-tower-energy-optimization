@@ -1,0 +1,6 @@
+name,target_type,horizon_minutes,naive_MAE,lstm_MAE,MAE_improvement_vs_naive_pct,naive_RMSE,lstm_RMSE,RMSE_improvement_vs_naive_pct,lstm_R2,selected_for_final
+target_history_with_q_15min,level,15,0.225,0.242,-7.5657,0.4422,0.3925,11.2556,0.9959,False
+target_history_no_q_15min,level,15,0.225,0.2648,-17.677,0.4422,0.4036,8.7375,0.9956,True
+target_history_no_q_30min,level,30,0.4329,0.561,-29.5944,0.7911,0.8547,-8.0383,0.9804,False
+target_history_no_q_60min,level,60,0.7947,1.0308,-29.7146,1.3772,1.494,-8.4821,0.9401,False
+delta_target_history_no_q_15min,delta_T,15,0.225,0.2293,-1.9139,0.4422,0.3748,15.2562,0.9962,False

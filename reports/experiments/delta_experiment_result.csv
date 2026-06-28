@@ -1,0 +1,2 @@
+name,feature_set,target_type,horizon_steps,horizon_minutes,history_steps,n_features,epochs,train_samples,val_samples,test_samples,naive_MAE,naive_RMSE,lstm_MAE,lstm_RMSE,lstm_R2,MAE_delta_lstm_minus_naive
+delta_target_history_no_q_15min,target_history_no_q,delta_T,3,15,24,7,6,141992,30427,30427,0.2249985635280609,0.44222933904906514,0.2293047457933426,0.37476202248342194,0.9962267875671387,0.004306182265281677
